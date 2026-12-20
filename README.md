@@ -2,7 +2,7 @@
 
 A basic circuit that lights an LED safely, using a resistor to limit the current.
 
-![LED circuit lit on a breadboard](led-circuit.jpg)
+![LED circuit lit on a breadboard](IMG_0042.jpeg.)
 
 ## Components
 - 1 red LED (5 mm)
