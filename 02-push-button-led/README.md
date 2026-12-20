@@ -2,7 +2,7 @@
 
 An LED that lights only while a push button is held down. This adds a switch to the circuit from Project 1.
 
-![Push button LED circuit](project2-photo.jpeg)
+![Push button LED circuit](project2-photo.jpeg.PNG)
 
 ## Components
 - 1 red LED (5 mm)
